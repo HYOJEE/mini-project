@@ -1,0 +1,257 @@
+/* 메인 페이지 스타일 */
+#visual {
+    height: 800px;
+    background-repeat: no-repeat;
+    background-position: 0 0;
+    background-size: cover;
+    background-image: url(../images/mainvisual_1.png);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#visual h2 {
+    color: #fff;
+    text-shadow: 0 4px 4px rgba(0, 0, 0, 0.43);
+    font-size: 92px;
+}
+#visual h2 div {
+    font-size: 32px;
+    text-align: center;
+}
+
+.main {
+}
+.main .con {
+    width: 100%;
+    background: #f3f2ee;
+}
+.main .con .inner {
+    padding: 0;
+    /* 실제놓이쓰지않고 컨텐츠 높이만큼 자동처리 */
+}
+.main .con h2 {
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.main .Specialoffer {
+}
+.main .Specialoffer .inner {
+    padding: 210px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 118px;
+}
+
+.main .Specialoffer .div_txt {
+}
+.main .Specialoffer .div_txt h2 {
+    color: #3e2b2c;
+    font-family: Arsenal;
+    font-size: 64px;
+    padding-bottom: 63px;
+    font-style: normal;
+    font-weight: 400;
+}
+.main .Specialoffer .div_txt p {
+    padding-bottom: 47px;
+    word-break: keep-all;
+}
+.main .Specialoffer .div_txt span {
+    padding: 8px 16px;
+    background: #3e2b2c;
+    font-weight: 400;
+    color: #f3f2ee;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.main .Specialoffer .div_img {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+}
+
+.main .Specialoffer .div_img .con1_room {
+    width: 390px;
+    height: 520px;
+}
+.main .Specialoffer .div_img .con1_dinning {
+    width: 300px;
+    height: 400px;
+}
+/* Specialoffer */
+
+.main .Mem_Rewar {
+    background-repeat: no-repeat;
+    background-position: 0 0;
+    background-size: cover;
+    background-image: url(../images/main/con2_bg.png);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 0;
+}
+.main .Mem_Rewar .inner {
+    background: #f3f2ee;
+    padding: 64px 120px;
+}
+.main .Mem_Rewar .inner h2 {
+    margin-bottom: 110px;
+    color: #3e2b2c;
+    text-align: center;
+    font-size: 52px;
+    font-weight: 400;
+}
+.main .Mem_Rewar .inner .card {
+    display: flex;
+    align-items: center;
+    align-items: flex-start;
+    gap: 120px;
+}
+.main .Mem_Rewar .inner .card .card_img:hover {
+    transform: scale(1.1);
+    transition: 0.8s;
+}
+.main .Mem_Rewar .inner .card .card_img img {
+    box-shadow: 3px 4px 12px 1px rgba(0, 0, 0, 0.24);
+    margin-bottom: 25px;
+}
+
+.main .Mem_Rewar .inner .card .card_img span {
+    display: flex;
+    justify-content: space-between;
+    gap: 13px;
+}
+
+.main .Mem_Rewar .inner .card span img {
+}
+.main .Mem_Rewar .inner .card h3 {
+    color: #3e2b2c;
+    font-size: 22px;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    text-align: center;
+}
+.main .Mem_Rewar .inner .card p {
+    color: #3e2b2c;
+    font-weight: 300;
+    text-align: center;
+}
+
+.main .rooms {
+    width: 100%;
+    padding-top: 210px;
+    background-color: #f3f2ee;
+}
+.main .rooms .rooms_header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 64px;
+}
+.main .rooms .rooms_header h2 {
+    color: #3e2b2c;
+    font-size: 64px;
+    text-transform: uppercase;
+}
+.main .rooms .rooms_header .btn {
+}
+.main .rooms .rooms_header .btn a {
+    text-transform: uppercase;
+    cursor: pointer;
+    color: #3e2b2c;
+    font-size: 16px;
+    font-weight: 300;
+}
+.main .rooms .rooms_type {
+    display: flex;
+    gap: 36px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+.main .rooms .rooms_type .rooms_type_btn {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.main .rooms .rooms_type .rooms_type_btn:hover {
+    font-weight: 700;
+}
+.main .rooms .rooms_img {
+    width: 100%;
+    height: 700px;
+    background-repeat: no-repeat;
+    background-image: url(../images/main/superior_double.png);
+    background-position: 0 0;
+
+    color: #fff;
+}
+
+.main .ShillaWay {
+}
+.main .ShillaWay .inner {
+    padding: 210px 0;
+}
+.main .ShillaWay h2 {
+    color: #3e2b2c;
+    text-align: center;
+    font-size: 64px;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin-bottom: 19px;
+}
+.main .ShillaWay p {
+    color: #3e2b2c;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 300;
+}
+.main .ShillaWay .list {
+    margin-top: 114px;
+}
+.main .ShillaWay .list .li {
+    display: flex;
+    align-items: center;
+    gap: 106px;
+    margin-bottom: 8px;
+}
+
+.main .ShillaWay .list .li:hover {
+    transform: scale(1.1);
+    transition: 0.8s;
+}
+.main .ShillaWay .list .li img {
+}
+
+.main .ShillaWay .list .li .txt {
+    align-items: flex-start;
+}
+.main .ShillaWay .list .li .txt h3 {
+    color: #3e2b2c;
+    font-size: 42px;
+    text-transform: uppercase;
+}
+.main .ShillaWay .list .li .txt .txt_sub {
+    font-size: 18px;
+    text-transform: uppercase;
+}
+
+.main .ShillaWay .list .li .txt .and {
+    font-family: 'Castoro Titling';
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 400;
+}
+.main .ShillaWay .list .li .txt p {
+    margin-top: 36px;
+    font-size: 16px;
+    font-weight: 300;
+    text-align: left;
+    word-break: keep-all;
+}
+/* 메인 페이지 스타일 */
